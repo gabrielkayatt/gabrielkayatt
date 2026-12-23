@@ -1,144 +1,97 @@
-<!-- README de perfil: gabrielkayatt -->
+<!-- Perfil GitHub: gabrielkayatt -->
 
 <div align="center">
-  <h1>Gabriel Cesar Kayatt Guarize</h1>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6d28d9&height=175&section=header&text=Gabriel%20Cesar%20Kayatt%20Guarize&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%26%20Desktop%20J%C3%BAnior%20%E2%80%A2%20.NET%20%7C%20PHP%20%7C%20SQL&descAlignY=63&descSize=15&animation=fadeIn" alt="Banner Gabriel Cesar Kayatt Guarize" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Habilita%C3%A7%C3%A3o+T%C3%A9cnica+em+Inform%C3%A1tica+%C2%B7+Senac+Vila+Prudente;Desenvolvedor+Full+Stack+%26+Desktop+J%C3%BAnior;Back-end+.NET+%2F+C%23+%C2%B7+PHP+%C2%B7+Bancos+de+Dados+SQL" alt="Typing SVG" />
-  </a>
+  <p>
+    <img src="https://img.shields.io/badge/Senac%20Vila%20Prudente-Habilita%C3%A7%C3%A3o%20T%C3%A9cnica%20em%20Inform%C3%A1tica-4c1d95?style=flat-square" alt="Formação" />
+    <img src="https://img.shields.io/badge/Foco-Back--end%20.NET%20%2F%20PHP-0ea5e9?style=flat-square" alt="Foco" />
+    <img src="https://img.shields.io/badge/Status-Aberto%20a%20Oportunidades-10b981?style=flat-square" alt="Status" />
+  </p>
 </div>
 
 ---
 
-### Sobre mim
+## Quem sou eu
 
-> Estudante em Habilitação Técnica em Informática pelo Senac Vila Prudente, focado em construir aplicações desktop e web completas, seguras e bem documentadas.
+Olá! Sou o **Gabriel**, estudante em **Habilitação Técnica em Informática** no **Senac Vila Prudente**, construindo minha trajetória como **Desenvolvedor Full Stack & Desktop Júnior** com foco especial em **Back-end .NET (C#) e PHP**.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Foco Técnico</strong><br><br>
-- Desenvolvimento <strong>Full Stack Web</strong> (PHP, HTML5, CSS3, JavaScript, Bootstrap, jQuery)<br>
-- Aplicações <strong>Desktop em C# / .NET (Windows Forms)</strong><br>
-- Modelagem e integração com <strong>MySQL e SQL Server</strong> (POO, PDO e ADO.NET)
-    </td>
-    <td width="50%" valign="top">
-      <strong>Evolução Contínua</strong><br><br>
-- Cursando <strong>Habilitação Técnica em Informática</strong> no <strong>Senac Vila Prudente</strong><br>
-- Aprofundamento em <strong>Back-end .NET / PHP</strong>, autenticação segura e consumo de APIs<br>
-- Boas práticas de versionamento com <strong>Git/GitHub</strong> e documentação de projetos
-    </td>
-  </tr>
-</table>
+- **Formação:** Habilitação Técnica em Informática *(em andamento)* — Senac Vila Prudente
+- **Especialidade:** Aplicações Desktop em **C# / .NET (Windows Forms)** e Sistemas Web em **PHP (POO + PDO)** integrados a **MySQL** e **SQL Server**
+- **Padrão de Portfólio:** Todos os projetos contam com scripts/backups de banco de dados, credenciais isoladas (`.gitignore` + arquivos `.example`) e documentação completa para execução local
+- **Objetivo:** Atuar em vagas de desenvolvimento Júnior / Estágio aplicando boas práticas de código, segurança e modelagem de dados
 
 ---
 
-### Stack & Ferramentas
+## Tecnologias & Ferramentas
+
+**Back-end & Desktop**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%20%2F%20WinForms-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+**Front-end**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+
+**Bancos de Dados**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+**Versionamento & Ambiente**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## Portfólio de Projetos
+
+### Trilha Desktop — C# / .NET & Bancos Relacionais
+
+| Projeto | Descrição | Stack | Código |
+| :--- | :--- | :--- | :---: |
+| **Sistema de Cadastro** | Gestão completa de pessoas, telefones e usuários com login, POO e script SQL pronto para importação | `C#` `WinForms` `MySQL` | [Acessar](https://github.com/gabrielkayatt/sistema-cadastro-csharp-mysql) |
+| **Dashboard de Gráficos** | Consulta dinâmica ao banco e geração visual de gráficos em tempo real com Chart Controls | `C#` `.NET` `SQL Server` | [Acessar](https://github.com/gabrielkayatt/dashboard-graficos-csharp-sqlserver) |
+| **Agenda de Compromissos** | Registro, edição e busca de compromissos por data integrados ao SQL Server (com backup `.bak`) | `C#` `WinForms` `SQL Server` | [Acessar](https://github.com/gabrielkayatt/agenda-compromissos-csharp-sqlserver) |
+| **Busca CEP** | Consumo da API REST ViaCEP para consulta e preenchimento automático de endereços | `C#` `WinForms` `REST API` | [Acessar](https://github.com/gabrielkayatt/busca-cep-csharp-viacep) |
+| **Gerador de Senhas** | Utilitário desktop com critérios personalizáveis para criação de senhas fortes | `C#` `WinForms` | [Acessar](https://github.com/gabrielkayatt/gerador-senhas-csharp) |
+
+### Trilha Web — Back-end PHP & Front-end
+
+| Projeto | Descrição | Stack | Código |
+| :--- | :--- | :--- | :---: |
+| **Sistema de Cadastro Web** | CRUD completo de pessoas e usuários em PHP POO com PDO, prepared statements e interface responsiva | `PHP` `PDO` `MySQL` `Bootstrap` | [Acessar](https://github.com/gabrielkayatt/sistema-cadastro-php-pdo) |
+| **Localizador de Locais Próximos** | Geolocalização no navegador, mapa interativo Leaflet, API PHP/PDO e cálculo Haversine no MySQL | `PHP` `MySQL` `Leaflet` `JS` | [Acessar](https://github.com/gabrielkayatt/localizador-locais-proximos-php) |
+| **Autenticação Segura** | Módulo de login com hash `bcrypt` (`password_hash`/`password_verify`) e proteção de rotas por sessão | `PHP` `PDO` `MySQL` | [Acessar](https://github.com/gabrielkayatt/autenticacao-segura-php-pdo) |
+| **CRUD de Clientes em TXT** | Aplicação PHP com controle de sessão e persistência estruturada em arquivo texto | `PHP` `Sessions` `TXT` | [Acessar](https://github.com/gabrielkayatt/crud-clientes-php-txt) |
+| **Landing Page Institucional** | Site One Page com rolagem suave, carrossel automático e layout institucional completo | `HTML5` `CSS3` `JS` `jQuery` | [Acessar](https://github.com/gabrielkayatt/landing-page-institucional-onepage) |
+| **Vitrine de Carros Esportivos** | Carrossel interativo de superesportivos com animações CSS modernas e JavaScript puro | `HTML5` `CSS3` `Vanilla JS` | [Acessar](https://github.com/gabrielkayatt/vitrine-carros-esportivos-js) |
+| **Site Temático de Chocolate** | Landing page responsiva utilizando grid, carrossel e componentes Bootstrap + Font Awesome | `HTML5` `CSS3` `Bootstrap` | [Acessar](https://github.com/gabrielkayatt/site-chocolate-bootstrap) |
+
+---
+
+## Métricas & Atividade
 
 <div align="center">
-
-| Frontend | Back-end & Dados | Ferramentas |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery&theme=dark" alt="Frontend" /> | <img src="https://skillicons.dev/icons?i=cs,dotnet,php,mysql&theme=dark" alt="Back-end e Dados" /> | <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=dark" alt="Ferramentas" /> |
-| <sub>HTML5 · CSS3 · JavaScript · Bootstrap · jQuery</sub> | <sub>C# · .NET / WinForms · PHP · MySQL · SQL Server</sub> | <sub>Git · GitHub · Visual Studio · VS Code</sub> |
-
-</div>
-
----
-
-### Projetos em Destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖥️ Sistema de Cadastro (C# + MySQL)</h3>
-      <p>Sistema desktop completo em C# Windows Forms para gestão de pessoas, telefones e usuários, com arquitetura orientada a objetos, autenticação e persistência no MySQL.</p>
-      <p>
-        <code>C#</code> <code>WinForms</code> <code>MySQL</code>
-      </p>
-      <p>
-        <a href="https://github.com/gabrielkayatt/sistema-cadastro-csharp-mysql">
-          <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Dashboard de Gráficos (C# + SQL Server)</h3>
-      <p>Aplicação desktop em C# Windows Forms integrada ao SQL Server para consulta dinâmica de dados e geração visual de gráficos interativos.</p>
-      <p>
-        <code>C#</code> <code>.NET</code> <code>SQL Server</code>
-      </p>
-      <p>
-        <a href="https://github.com/gabrielkayatt/dashboard-graficos-csharp-sqlserver">
-          <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👥 Sistema de Cadastro Web (PHP + PDO)</h3>
-      <p>Aplicação web full stack para gerenciamento de pessoas e usuários em PHP orientado a objetos com PDO, prepared statements, banco MySQL e interface responsiva em Bootstrap.</p>
-      <p>
-        <code>PHP</code> <code>PDO</code> <code>MySQL</code> <code>Bootstrap</code>
-      </p>
-      <p>
-        <a href="https://github.com/gabrielkayatt/sistema-cadastro-php-pdo">
-          <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📍 Localizador de Locais Próximos</h3>
-      <p>Aplicação web de geolocalização com mapa interativo em Leaflet, API em PHP/PDO e cálculo geográfico de distância pela fórmula de Haversine diretamente no MySQL.</p>
-      <p>
-        <code>PHP</code> <code>Leaflet</code> <code>MySQL</code> <code>JavaScript</code>
-      </p>
-      <p>
-        <a href="https://github.com/gabrielkayatt/localizador-locais-proximos-php">
-          <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<details open>
-  <summary><strong>Outros projetos do portfólio</strong></summary>
-  <br>
-  <ul>
-    <li><strong><a href="https://github.com/gabrielkayatt/agenda-compromissos-csharp-sqlserver">Agenda de Compromissos (C# + SQL Server)</a></strong> — Agenda desktop em C# Windows Forms integrada ao SQL Server para registro e consulta de compromissos por data.</li>
-    <li><strong><a href="https://github.com/gabrielkayatt/busca-cep-csharp-viacep">Busca CEP (C# + ViaCEP)</a></strong> — Aplicação desktop em C# Windows Forms que consome a API REST do ViaCEP para preenchimento automático de endereços.</li>
-    <li><strong><a href="https://github.com/gabrielkayatt/gerador-senhas-csharp">Gerador de Senhas (C#)</a></strong> — Utilitário desktop em C# Windows Forms para geração de senhas seguras com critérios configuráveis.</li>
-    <li><strong><a href="https://github.com/gabrielkayatt/autenticacao-segura-php-pdo">Autenticação Segura (PHP + PDO)</a></strong> — Módulo de login em PHP (POO + PDO) com hash bcrypt e proteção de rotas por sessão.</li>
-    <li><strong><a href="https://github.com/gabrielkayatt/crud-clientes-php-txt">CRUD de Clientes (PHP + TXT)</a></strong> — Sistema web CRUD em PHP com autenticação por sessão e persistência estruturada em arquivo texto.</li>
-    <li><strong><a href="https://github.com/gabrielkayatt/landing-page-institucional-onepage">Landing Page Institucional One Page</a></strong> — Página institucional responsiva com HTML5, CSS3, JavaScript, jQuery, rolagem suave e carrossel interativo.</li>
-    <li><strong><a href="https://github.com/gabrielkayatt/site-chocolate-bootstrap">Site Temático de Chocolate (Bootstrap)</a></strong> — Landing page responsiva desenvolvida com HTML5, CSS3, Bootstrap e Font Awesome.</li>
-    <li><strong><a href="https://github.com/gabrielkayatt/vitrine-carros-esportivos-js">Vitrine de Carros Esportivos (Vanilla JS)</a></strong> — Carrossel interativo de veículos esportivos construído com HTML5, CSS3 moderno e JavaScript puro.</li>
-  </ul>
-</details>
-
----
-
-### Atividade e Métricas no GitHub
-
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielkayatt&theme=github_dark" alt="Gráfico de atividade no GitHub" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=gabrielkayatt&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas de Gabriel Kayatt" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielkayatt&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=6&locale=pt-br" alt="Linguagens mais usadas" />
 </div>
 
 <br />
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=gabrielkayatt&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielkayatt&layout=compact&theme=transparent&hide_border=true&langs_count=6&locale=pt-br" alt="Linguagens mais usadas" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gabrielkayatt&theme=tokyo-night&hide_border=true&area=true&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico de contribuições" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=gabrielkayatt&theme=transparent&hide_border=true&locale=pt_BR&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="Sequência de contribuições no GitHub" />
-</div>
-
----
-
-<div align="center">
-  <sub><em>“Transformando aprendizado contínuo em soluções práticas, limpas e bem estruturadas.”</em></sub>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:312e81,100:0f172a&height=90&section=footer" alt="Rodapé" />
 </div>
